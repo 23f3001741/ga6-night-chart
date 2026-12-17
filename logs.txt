@@ -2052,3 +2052,10 @@
 2026-12-17 20:09:00 no chart open
 2026-12-17 20:09:31 no chart open
 2026-12-17 20:10:02 no chart open
+2026-12-17 20:10:34 no chart open
+2026-12-17 20:11:05 no chart open
+2026-12-17 20:11:36 no chart open
+2026-12-17 20:12:07 no chart open
+2026-12-17 20:12:38 no chart open
+2026-12-17 20:13:09 chart is OPEN (best so far 0, attempt 1/8)
+2026-12-17 20:13:09 EVENT [success] chart_open: Chart is OPEN — actions watcher is extracting and submitting now
