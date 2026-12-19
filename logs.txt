@@ -6869,3 +6869,7 @@
 2026-12-19 21:32:46 extraction incomplete (assignment=None, 0/? dates); trying LLM fallback
 2026-12-19 21:32:46 attempt failed: RuntimeError could not extract assignment/values (assignment=None, dates=0)
 2026-12-19 21:32:46 EVENT [error] attempt_failed: Attempt 1/8 failed: RuntimeError: could not extract assignment/values (assignment=None, dates=0)
+2026-12-19 21:33:18 chart is OPEN (best so far 0, attempt 2/8)
+2026-12-19 21:33:39 extraction incomplete (assignment=None, 0/? dates); trying LLM fallback
+2026-12-19 21:33:39 attempt failed: RuntimeError could not extract assignment/values (assignment=None, dates=0)
+2026-12-19 21:33:39 EVENT [error] attempt_failed: Attempt 2/8 failed: RuntimeError: could not extract assignment/values (assignment=None, dates=0)
