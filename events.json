@@ -406,5 +406,13 @@
   "level": "success",
   "kind": "chart_open",
   "text": "Chart is OPEN \u2014 actions watcher is extracting and submitting now"
+ },
+ {
+  "id": "1797715966041-actions",
+  "t": "2026-12-19T21:32:46Z",
+  "host": "actions",
+  "level": "error",
+  "kind": "attempt_failed",
+  "text": "Attempt 1/8 failed: RuntimeError: could not extract assignment/values (assignment=None, dates=0)"
  }
 ]
