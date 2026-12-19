@@ -436,7 +436,11 @@ def find_assignment(objs, text):
                 for k, v in o.items():
                     if re.fullmatch(r"assignment(_?id)?", str(k), re.I) and isinstance(v, str) and v:
                         return v
-    m = re.search(r"(?:assignment|ID)\s*(?:id)?\s*[:#]?\s*([A-Za-z0-9][A-Za-z0-9_-]{3,40})", text, re.I)
+    m = re.search(
+    r"\b(?:assignment(?:_?id)?|id)\b\s*[:#=]?\s*([A-Za-z0-9][A-Za-z0-9_-]{3,40})",
+    text,
+    re.I
+)
     return m.group(1) if m else None
 
 
