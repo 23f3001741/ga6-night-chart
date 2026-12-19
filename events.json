@@ -470,5 +470,13 @@
   "level": "error",
   "kind": "attempt_failed",
   "text": "Attempt 8/8 failed: RuntimeError: could not extract assignment/values (assignment=None, dates=0)"
+ },
+ {
+  "id": "1797716374692-actions",
+  "t": "2026-12-19T21:39:34Z",
+  "host": "actions",
+  "level": "error",
+  "kind": "attempt_cap",
+  "text": "All 8 attempts used while the chart was open; still watching"
  }
 ]
