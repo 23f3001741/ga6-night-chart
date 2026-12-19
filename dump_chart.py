@@ -429,19 +429,33 @@ def collect_strings(objs, extra):
     return out
 
 
+
 def find_assignment(objs, text):
+    # First, look for an explicit assignment ID in structured data.
     for root in objs:
-        for o in walk(root):
-            if isinstance(o, dict):
-                for k, v in o.items():
-                    if re.fullmatch(r"assignment(_?id)?", str(k), re.I) and isinstance(v, str) and v:
-                        return v
-    m = re.search(
-    r"\b(?:assignment(?:_?id)?|id)\b\s*[:#=]?\s*([A-Za-z0-9][A-Za-z0-9_-]{3,40})",
-    text,
-    re.I
-)
-    return m.group(1) if m else None
+        for obj in walk(root):
+            if isinstance(obj, dict):
+                for key, value in obj.items():
+                    if (
+                        re.fullmatch(r"assignment(_?id)?", str(key), re.I)
+                        and isinstance(value, str)
+                        and re.fullmatch(r"[A-Za-z0-9_-]{4,50}", value)
+                    ):
+                        return value
+
+    # Only accept explicitly labelled assignment IDs in page text.
+    patterns = [
+        r"""assignment(?:_id)?\s*[:=]\s*["']([A-Za-z0-9_-]{4,50})["']""",
+        r"""assignment(?:_id)?\s*[:=]\s*([A-Za-z0-9_-]{4,50})\b""",
+    ]
+
+    for pattern in patterns:
+        match = re.search(pattern, text, re.I)
+        if match:
+            return match.group(1)
+
+    return None
+
 
 
 def parse_json_safe(s):
