@@ -462,5 +462,13 @@
   "level": "error",
   "kind": "attempt_failed",
   "text": "Attempt 7/8 failed: RuntimeError: could not extract assignment/values (assignment=None, dates=0)"
+ },
+ {
+  "id": "1797716342611-actions",
+  "t": "2026-12-19T21:39:02Z",
+  "host": "actions",
+  "level": "error",
+  "kind": "attempt_failed",
+  "text": "Attempt 8/8 failed: RuntimeError: could not extract assignment/values (assignment=None, dates=0)"
  }
 ]
