@@ -472,11 +472,11 @@
   "text": "All 8 attempts used while the chart was open; still watching"
  },
  {
-  "id": "1797723609232-actions",
-  "t": "2026-12-19T23:40:09Z",
+  "id": "1797725396938-actions",
+  "t": "2026-12-20T00:09:56Z",
   "host": "actions",
-  "level": "error",
-  "kind": "attempt_cap",
-  "text": "All 8 attempts used while the chart was open; still watching"
+  "level": "warn",
+  "kind": "takeover",
+  "text": "AWS watcher went quiet \u2014 GitHub Actions backup is now checking every 30s"
  }
 ]
