@@ -1,13 +1,5 @@
 [
  {
-  "id": "1797531234368-actions",
-  "t": "2026-12-17T18:13:54Z",
-  "host": "actions",
-  "level": "warn",
-  "kind": "takeover",
-  "text": "AWS watcher went quiet \u2014 GitHub Actions backup is now checking every 30s"
- },
- {
   "id": "1797538389684-actions",
   "t": "2026-12-17T20:13:09Z",
   "host": "actions",
@@ -478,5 +470,13 @@
   "level": "error",
   "kind": "attempt_failed",
   "text": "Attempt 4/8 failed: RuntimeError: could not extract assignment/values (assignment=None, dates=0)"
+ },
+ {
+  "id": "1797725639123-actions",
+  "t": "2026-12-20T00:13:59Z",
+  "host": "actions",
+  "level": "error",
+  "kind": "attempt_failed",
+  "text": "Attempt 5/8 failed: RuntimeError: could not extract assignment/values (assignment=None, dates=0)"
  }
 ]
