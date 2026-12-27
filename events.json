@@ -1,13 +1,5 @@
 [
  {
-  "id": "1797636566455-actions",
-  "t": "2026-12-18T23:29:26Z",
-  "host": "actions",
-  "level": "error",
-  "kind": "attempt_failed",
-  "text": "Attempt 1/8 failed: RuntimeError: could not extract assignment/values (assignment='ENTIAL', dates=0)"
- },
- {
   "id": "1797636620273-actions",
   "t": "2026-12-18T23:30:20Z",
   "host": "actions",
@@ -474,6 +466,14 @@
  {
   "id": "1798380119962-actions",
   "t": "2026-12-27T14:01:59Z",
+  "host": "actions",
+  "level": "warn",
+  "kind": "takeover",
+  "text": "AWS watcher went quiet \u2014 GitHub Actions backup is now checking every 30s"
+ },
+ {
+  "id": "1798401165263-actions",
+  "t": "2026-12-27T19:52:45Z",
   "host": "actions",
   "level": "warn",
   "kind": "takeover",
